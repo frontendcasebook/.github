@@ -10,7 +10,8 @@ Every tool below links the case that explains each finding. All of them, with wh
 
 **[casebook-plugins](https://github.com/frontendcasebook/casebook-plugins)**, for Claude Code:
 - `casebook` (in Claude's plugin directory): reviews frontend code for 20 common faults, coaches you through a bug before fixing it, and finds the case for a symptom.
-- `casebook-interview`: a mock frontend system design interview on one of 38 problems.
+- `casebook-interview` (in Claude's plugin directory): a mock frontend system design interview on one of 38 problems.
+- `casebook-explain` (in Claude's plugin directory): explains a Lighthouse report, axe results, a HAR file, headers, bundle stats, a trace or a browser error in plain English, with the case behind each finding.
 - `casebook-guard`: lints each file Claude edits and hands the finding back with its case.
 
 ```
@@ -22,6 +23,10 @@ Every tool below links the case that explains each finding. All of them, with wh
 - [@frontendcasebook/eslint-plugin](https://www.npmjs.com/package/@frontendcasebook/eslint-plugin): ESLint and Stylelint rules for bugs the cases cover, such as a fetch in an effect with no cleanup, or an array index used as a list key.
 - [@frontendcasebook/explain](https://www.npmjs.com/package/@frontendcasebook/explain): explains Lighthouse reports, axe results, HAR files, headers, bundle stats and traces in plain English, and fails a build when mocks or devtools reach production.
 - [@frontendcasebook/vitest-env-audit](https://www.npmjs.com/package/@frontendcasebook/vitest-env-audit): finds the Vitest test files that pass without jsdom, and pins them to node.
+- [@frontendcasebook/layout-lint](https://www.npmjs.com/package/@frontendcasebook/layout-lint): opens your pages at each width, optionally with worst-case API data, and reports every element that scrolls the page sideways or hides text, with the cause.
+- [@frontendcasebook/support-claims](https://www.npmjs.com/package/@frontendcasebook/support-claims): checks the browser-support claims in your docs against web-features and fails CI when one goes stale.
+- [@frontendcasebook/truncated](https://www.npmjs.com/package/@frontendcasebook/truncated): shows a truncated label's full text only when it is really clipped, and opens its tooltip on keyboard focus but not after a click.
+- [@frontendcasebook/pr-shots](https://www.npmjs.com/package/@frontendcasebook/pr-shots): before and after screenshots for a pull request, same states and sizes on both sides, written as markdown for the description.
 
 ```
 npm install --save-dev @frontendcasebook/eslint-plugin
